@@ -7,9 +7,9 @@ to entry.txt in the output directory.
 import os
 
 ENTRY = (
-    "v9.4.1: Fixed the fridge door closing by itself. "
-    "Known issue: it still opens at 2 a.m. for a man looking for answers "
-    "in the leftover rice."
+    "v7.3.9: Leftovers now carry date labels. "
+    "Bug #SOUP-9: Sunday's 'soup, probably' still sits behind the milk, "
+    "gaining seniority."
 )
 
 MAX_CHARS = 160

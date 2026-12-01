@@ -8,7 +8,9 @@ Entry for the make.fun competition [Release Notes From Real Life](https://make.f
 
 The program writes one changelog line, at most 160 characters, about an everyday habit that no patch has ever fixed, to `/output/entry.txt`:
 
-> v9.4.1: Fixed the fridge door closing by itself. Known issue: it still opens at 2 a.m. for a man looking for answers in the leftover rice.
+> v7.3.9: Leftovers now carry date labels. Bug #SOUP-9: Sunday's 'soup, probably' still sits behind the milk, gaining seniority.
+
+The line is 126 characters. The labels shipped, the soup stayed: a Sunday leftover behind the milk has now outlasted everything around it.
 
 ## Run
 
