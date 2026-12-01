@@ -8,9 +8,9 @@ Entry for the make.fun competition [Release Notes From Real Life](https://make.f
 
 The program writes one changelog line, at most 160 characters, about an everyday habit that no patch has ever fixed, to `/output/entry.txt`:
 
-> v7.3.9: Leftovers now carry date labels. Bug #SOUP-9: Sunday's 'soup, probably' still sits behind the milk, gaining seniority.
+> v3.3.2: Voice notes now show duration. Bug #QUICK-7: 'quick one' still runs 7 minutes, with 3 false endings.
 
-The line is 126 characters. The labels shipped, the soup stayed: a Sunday leftover behind the milk has now outlasted everything around it.
+The line is 108 characters. The duration label shipped, the habit did not change: a "quick one" still takes seven minutes and ends three times before it ends.
 
 ## Run
 
