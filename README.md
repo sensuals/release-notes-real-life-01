@@ -8,9 +8,9 @@ Entry for the make.fun competition [Release Notes From Real Life](https://make.f
 
 The program writes one changelog line, at most 160 characters, about an everyday habit that no patch has ever fixed, to `/output/entry.txt`:
 
-> v3.3.2: Voice notes now show duration. Bug #QUICK-7: 'quick one' still runs 7 minutes, with 3 false endings.
+> v1.4.1: Fitted sheet now 'deep fit'. Bug #POP-4: corner 4 fitted. Corner 1 ejected.
 
-The line is 108 characters. The duration label shipped, the habit did not change: a "quick one" still takes seven minutes and ends three times before it ends.
+The line is 83 characters. The deep fit shipped, the sheet did not change: fitting the fourth corner still ejects the first.
 
 ## Run
 

@@ -7,9 +7,8 @@ to entry.txt in the output directory.
 import os
 
 ENTRY = (
-    "v3.3.2: Voice notes now show duration. "
-    "Bug #QUICK-7: 'quick one' still runs 7 minutes, "
-    "with 3 false endings."
+    "v1.4.1: Fitted sheet now 'deep fit'. "
+    "Bug #POP-4: corner 4 fitted. Corner 1 ejected."
 )
 
 MAX_CHARS = 160
